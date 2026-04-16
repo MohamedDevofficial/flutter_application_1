@@ -1,16 +1,51 @@
-# flutter_application_1
+# 📰 News App
 
-A new Flutter project.
+A simple Flutter News Application that displays the latest news articles using a REST API.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- Display latest news articles
+- Category-based news (optional)
+- View full article details
+- Open news in browser
+- Clean and simple UI
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🧰 Tech Stack
+
+- Flutter 💙
+- Dart
+- REST API (News API)
+- BLoC / Cubit (State Management)
+
+---
+
+## 📱 Screens
+
+- Home Screen (News List)
+- Article Details Screen
+- Loading State
+- Error State
+
+---
+
+## 🔌 API Used
+
+This app uses a News API such as:
+
+- https://newsapi.org
+
+You need to add your API key in the project.
+
+---
+
+## ⚙️ Installation
+
+```bash
+git clone https://github.com/your-username/news-app.git
+cd news-app
+flutter pub get
+flutter run
